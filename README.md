@@ -10,7 +10,7 @@ Building automated AI documentary production pipelines, Remotion 2D motion-graph
 Copy and paste this single line into **Antigravity, Claude Code, Cursor, or Codex** to automatically download, install, verify, and initialize the entire documentary pipeline:
 
 ```text
-Download and set up https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git automatically: clone the repo, install all dependencies in root and engine/remotion using pnpm (install pnpm if missing), install Python edge-tts, verify Node.js/FFmpeg/Chrome, run npm run check:env, npm run db:init, and npm run assets:verify, fix any setup issues automatically, then read docs/ARCHITECTURE.md and STEP_BY_STEP.txt and confirm when the pipeline is ready to produce a documentary.
+Download and set up https://github.com/CodeWithsSubhan/the-world-decoded-pipeline.git automatically: clone the repo, install all dependencies in root and engine/remotion using pnpm (install pnpm if missing), install Python edge-tts, verify Node.js/FFmpeg/Chrome, run npm run check:env, npm run db:init, and npm run assets:verify, then read AGENTS.md, docs/ARCHITECTURE.md, and STEP_BY_STEP.txt (enforcing Antigravity image-generator for AI thumbnails and real/AI images in >= 45% of video shots) and confirm when ready.
 ```
 
 ### Direct Links
